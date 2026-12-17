@@ -17,7 +17,8 @@ branch [`sukoshi1507/firmware:m5stack-fire-lora`](https://github.com/sukoshi1507
 - Optional: M5Stack GNSS unit (AT6668 / ATGM336H-family) on **Grove C** (blue, UART)
 
 Everything below was validated on a real unit: display, 3 buttons, SX1262 radio on EU_868 /
-LongFast (869.525 MHz, 22 dBm), Meshtastic Web client over USB, GPS fix and satellites.
+LongFast (869.525 MHz, 22 dBm), Meshtastic Web client over USB, GPS fix and satellites, and
+an over-the-air exchange with a second Meshtastic device.
 
 ## Download & flash
 
