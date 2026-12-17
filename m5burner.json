@@ -1,0 +1,14 @@
+{
+  "name": "Meshtastic M5Stack Fire + LoRa868",
+  "description": "Meshtastic 2.7.26 firmware for M5Stack Fire v2.7 with Module LoRa868 v1.2 (E22-900M22S / SX1262). Notes: Module LoRa868 v1.2 DIP switches must be set to NSS=G5, BUSY=G2, RST=G13, IRQ=G35. Includes display, two-way rocker buttons (left=up/prev, middle=select, right=down/next) and GPS on Grove C (G16/G17, auto-baud).",
+  "keywords": "Meshtastic,LoRa,SX1262,M5Stack,Fire,LoRa868,GPS,ESP32",
+  "author": "sukoshi1507",
+  "repository": "https://github.com/sukoshi1507/m5stack-fire-lora-meshtastic",
+  "firmware_category": {
+    "path": "firmware",
+    "device": ["M5Stack Fire"],
+    "default_baud": 921600
+  },
+  "version": "2.7.26",
+  "framework": "Arduino"
+}
